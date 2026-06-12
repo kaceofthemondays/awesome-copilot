@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Split-Stem Flower Color Experiment</title>
+<style>
+  /* ---------- Print + Page Setup ---------- */
+  @page {
+    size: letter;       /* 8.5in x 11in */
+    margin: 0.5in;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+    color: #2b2b2b;
+    background: #f4f7fb;
+    line-height: 1.45;
+  }
+
+  /* Each .page prints on its own sheet */
+  .page {
+    background: #ffffff;
+    width: 7.5in;          /* 8.5in - margins */
+    min-height: 10in;
+    margin: 24px auto;
+    padding: 0.45in 0.5in;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.10);
+    page-break-after: always;
+    position: relative;
+    overflow: hidden;
+  }
+  .page:last-of-type { page-break-after: auto; }
+
+  /* ---------- Headers ---------- */
+  .page-banner {
+    text-align: center;
+    border-bottom: 4px dashed #ff8fab;
+    padding-bottom: 14px;
+    margin-bottom: 22px;
+  }
+  .page-banner .eyebrow {
+    display: inline-block;
+    background: linear-gradient(90deg,#7c5cff,#5ab0ff);
+    color: #fff;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding: 5px 16px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .page-banner h1 {
+    margin: 6px 0 4px;
+    font-size: 30px;
+    color: #3a2e7a;
+  }
+  .page-banner p { margin: 0; color: #6b6b6b; font-size: 14px; }
+
+  h2.section-title {
+    font-size: 22px;
+    color: #2c7a4b;
+    margin: 0 0 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* ---------- Checklist ---------- */
+  .checklist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .checklist li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #f1f8ff;
+    border: 2px solid #d3e7ff;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    font-size: 17px;
+  }
+  .checklist li .box {
+    flex: 0 0 26px;
+    height: 26px;
+    border: 3px solid #5ab0ff;
+    border-radius: 6px;
+    background: #fff;
+  }
+  .checklist li .emoji { font-size: 24px; flex: 0 0 28px; text-align: center; }
+  .checklist li .label { flex: 1; }
+  .checklist li small { display:block; color:#7a7a7a; font-size:13px; font-weight:normal; }
+
+  .adult-warning {
+    background: #fff4e5;
+    border: 2px solid #ffb454;
+    color: #9a5b00;
+  }
+  .badge-adult {
+    background: #ff5252;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 3px 9px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    margin-left: 6px;
+    white-space: nowrap;
+  }
+
+  /* ---------- Steps ---------- */
+  .layout-two {
+    display: flex;
+    gap: 22px;
+    align-items: flex-start;
+  }
+  .steps-col { flex: 1.4; }
+  .side-col  { flex: 1; }
+
+  ol.steps {
+    list-style: none;
+    counter-reset: step;
+    padding: 0;
+    margin: 0;
+  }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 12px 12px 12px 52px;
+    margin-bottom: 10px;
+    background: #f6fbf6;
+    border: 2px solid #d7eedd;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    background: #2c7a4b;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  /* ---------- Callout / Sidebar boxes ---------- */
+  .callout {
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border: 2px solid;
+  }
+  .callout h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .callout ul { margin: 0; padding-left: 20px; font-size: 14px; }
+  .callout ul li { margin-bottom: 5px; }
+  .callout .age-tag {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    color: #fff;
+  }
+
+  .callout.tot   { background: #fff0f6; border-color: #ff8fab; }
+  .callout.tot .age-tag { background:#ff5c8a; }
+  .callout.kid   { background: #eef4ff; border-color: #7c9cff; }
+  .callout.kid .age-tag { background:#5a72ff; }
+
+  .troubleshoot {
+    margin-top: 18px;
+    background: #fffbea;
+    border: 2px dashed #f2c94c;
+    border-radius: 14px;
+    padding: 14px 18px;
+  }
+  .troubleshoot h3 { margin: 0 0 10px; font-size: 16px; color:#8a6d00; }
+  .troubleshoot .tips {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .troubleshoot .tip {
+    flex: 1;
+    min-width: 160px;
+    background: #fff;
+    border: 1px solid #f0dd9a;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 13.5px;
+  }
+  .troubleshoot .tip strong { display:block; color:#b07c00; margin-bottom:3px; }
+
+  /* ---------- Science Log ---------- */
+  .name-date {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 20px;
+  }
+  .name-date .field {
+    flex: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #3a2e7a;
+  }
+  .name-date .line {
+    flex: 1;
+    border-bottom: 2.5px solid #b8b8d8;
+    height: 22px;
+  }
+
+  .log-section { margin-bottom: 16px; }
+  .log-section .log-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2c7a4b;
+    margin-bottom: 8px;
+  }
+  .log-section .num {
+    background: #2c7a4b;
+    color: #fff;
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    display:inline-flex; align-items:center; justify-content:center;
+    font-size: 13px;
+  }
+  .write-line {
+    border-bottom: 2px dotted #c4c4d6;
+    height: 26px;
+    margin-bottom: 8px;
+  }
+  .draw-box {
+    border: 3px solid #d3e7ff;
+    border-radius: 12px;
+    background:
+      linear-gradient(#fbfdff 0 0) padding-box;
+    width: 100%;
+  }
+  .draw-box.tall  { height: 2.1in; }
+  .draw-box.short { height: 1.55in; }
+  .draw-box .hint {
+    color:#bfcfe6;
+    font-size: 12px;
+    padding: 8px 12px;
+    font-style: italic;
+  }
+
+  .footer-note {
+    position: absolute;
+    bottom: 0.28in;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 11px;
+    color: #b0b0b0;
+  }
+
+  /* ---------- Screen-only helper ---------- */
+  .print-tip {
+    max-width: 7.5in;
+    margin: 16px auto 0;
+    font-size: 13px;
+    color: #6b6b6b;
+    text-align: center;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .page {
+      box-shadow: none;
+      margin: 0;
+      border-radius: 0;
+      width: auto;
+      min-height: auto;
+    }
+    .print-tip { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<p class="print-tip">💡 Tip: Press <strong>Ctrl/Cmd + P</strong>, choose “Save as PDF,” set margins to Default, and enable “Background graphics” for full color.</p>
+
+<!-- ============ PAGE 1: KITCHEN INVENTORY CHECKLIST ============ -->
+<section class="page">
+  <div class="page-banner">
+    <span class="eyebrow">Split-Stem Flower Color Experiment</span>
+    <h1>🌸 Kitchen Inventory Checklist 🌸</h1>
+    <p>Gather everything tonight before we begin — check each box as you go!</p>
+  </div>
+
+  <h2 class="section-title">🧺 What We Need</h2>
+
+  <ul class="checklist">
+    <li>
+      <span class="box"></span><span class="emoji">🌼</span>
+      <span class="label">1 healthy <strong>white Dianthus or carnation</strong>
+        <small>Pick one with a thick, sturdy stem.</small></span>
+    </li>
+    <li>
+      <span class="box"></span><span class="emoji">🥤</span>
+      <span class="label">2 narrow cups <strong>or small test tubes</strong></span>
+    </li>
+    <li>
+      <span class="box"></span><span class="emoji">🎨</span>
+      <span class="label">2 vibrant food coloring colors
+        <small>We suggest Blue 💙 and Red ❤️</small></span>
+    </li>
+    <li class="adult-warning">
+      <span class="box"></span><span class="emoji">✂️</span>
+      <span class="label">Sharp knife or scissors
+        <span class="badge-adult">Adult Only</span>
+        <small>A grown-up makes every cut.</small></span>
+    </li>
+    <li>
+      <span class="box"></span><span class="emoji">🩹</span>
+      <span class="label">Tape <strong>or a rubber band</strong></span>
+    </li>
+    <li>
+      <span class="box"></span><span class="emoji">💧</span>
+      <span class="label">Warm water</span>
+    </li>
+    <li>
+      <span class="box"></span><span class="emoji">🖨️</span>
+      <span class="label">A printer <strong>+ a clipboard & crayons for the kids</strong></span>
+    </li>
+  </ul>
+
+  <div class="footer-note">Split-Stem Flower Color Experiment • Page 1 of 3 • Family Science Night 🔬</div>
+</section>
+
+<!-- ============ PAGE 2: STEP-BY-STEP ACTIVITY GUIDE ============ -->
+<section class="page">
+  <div class="page-banner">
+    <span class="eyebrow">Split-Stem Flower Color Experiment</span>
+    <h1>🔬 Step-by-Step Activity Guide 🔬</h1>
+    <p>Follow the numbered steps — then peek at the age tips beside them!</p>
+  </div>
+
+  <div class="layout-two">
+    <div class="steps-col">
+      <h2 class="section-title">🌈 The Steps</h2>
+      <ol class="steps">
+        <li>Fill both cups with warm water.</li>
+        <li>Add 25+ drops of color to each cup.</li>
+        <li>Stir until colors look bold.</li>
+        <li>👩 Adult: split the stem up the middle.</li>
+        <li>👩 Adult: trim the base at a 45° angle.</li>
+        <li>Place one stem half in each color.</li>
+        <li>Tape the cups together to stay upright.</li>
+        <li>Draw your flower now (Hour 0).</li>
+        <li>Check back in 2 hours… then morning!</li>
+      </ol>
+    </div>
+
+    <div class="side-col">
+      <div class="callout tot">
+        <h3>🧸 <span class="age-tag">Age 2.5</span> Sensory & Senses</h3>
+        <ul>
+          <li>Count the color drops out loud: 1, 2, 3…</li>
+          <li>Let her stir the water and watch it swirl.</li>
+          <li>Name the colors: “Blue!” “Red!”</li>
+          <li>Touch the petals — soft or stiff?</li>
+        </ul>
+      </div>
+
+      <div class="callout kid">
+        <h3>📓 <span class="age-tag">Age 6.5</span> Hypothesis & Tracking</h3>
+        <ul>
+          <li>Guess the result before you start.</li>
+          <li>Measure & count the drops precisely.</li>
+          <li>Log each check-in time on the worksheet.</li>
+          <li>Talk about <strong>capillary action</strong> — water climbs the stem like a straw!</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="troubleshoot">
+    <h3>🛠️ Quick Troubleshooting</h3>
+    <div class="tips">
+      <div class="tip">
+        <strong>💧 Use Warm Water</strong>
+        Warm water travels up the stem faster than cold.
+      </div>
+      <div class="tip">
+        <strong>🎨 Go Bold: 25+ Drops</strong>
+        Heavy color makes the petals change clearly.
+      </div>
+      <div class="tip">
+        <strong>✂️ Cut at 45° Under Water</strong>
+        An angled, underwater cut stops air bubbles from blocking the stem.
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">Split-Stem Flower Color Experiment • Page 2 of 3 • Family Science Night 🔬</div>
+</section>
+
+<!-- ============ PAGE 3: PRINTABLE SCIENCE LOG ============ -->
+<section class="page">
+  <div class="page-banner">
+    <span class="eyebrow">My Science Notebook</span>
+    <h1>📝 Flower Power Science Log 📝</h1>
+    <p>Be a real scientist — guess, watch, and draw what happens!</p>
+  </div>
+
+  <div class="name-date">
+    <div class="field">Name: <span class="line"></span></div>
+    <div class="field">Date: <span class="line"></span></div>
+  </div>
+
+  <div class="log-section">
+    <div class="log-head"><span class="num">1</span>🤔 My Hypothesis (My Best Guess)</div>
+    <div class="write-line"></div>
+    <div class="write-line"></div>
+  </div>
+
+  <div class="log-section">
+    <div class="log-head"><span class="num">2</span>⏱️ The Setup — Hour 0</div>
+    <div class="draw-box tall"><span class="hint">Draw your fresh white flower and the colored cups…</span></div>
+  </div>
+
+  <div class="log-section">
+    <div class="log-head"><span class="num">3</span>🔎 First Check-In — Hour 2</div>
+    <div class="draw-box short"><span class="hint">Draw or write what you notice now…</span></div>
+  </div>
+
+  <div class="log-section">
+    <div class="log-head"><span class="num">4</span>🌅 Final Result — Next Morning</div>
+    <div class="draw-box short"><span class="hint">Draw your bi-color flower!</span></div>
+    <div class="log-head" style="margin-top:10px;font-size:14px;">✨ What I learned:</div>
+    <div class="write-line"></div>
+  </div>
+
+  <div class="footer-note">Split-Stem Flower Color Experiment • Page 3 of 3 • Great work, scientist! 🌟</div>
+</section>
+
+</body>
+</html>
