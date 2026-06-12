@@ -13,118 +13,161 @@
 
   * { box-sizing: border-box; }
 
+  :root {
+    --blue:   #1565ff;
+    --red:    #ff3b30;
+    --yellow: #ffc400;
+    --green:  #18c07a;
+    --ink:    #14181f;
+    --paper:  #ffffff;
+  }
+
   html, body {
     margin: 0;
     padding: 0;
-    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
-    color: #2b2b2b;
-    background: #f4f7fb;
-    line-height: 1.45;
+    font-family: "Poppins", "Verdana", "Segoe UI", "Trebuchet MS", sans-serif;
+    color: var(--ink);
+    background: #e9edf3;
+    line-height: 1.4;
+    -webkit-font-smoothing: antialiased;
   }
 
   /* Each .page prints on its own sheet */
   .page {
-    background: #ffffff;
+    background: var(--paper);
     width: 7.5in;          /* 8.5in - margins */
     min-height: 10in;
     margin: 24px auto;
-    padding: 0.45in 0.5in;
-    border-radius: 18px;
-    box-shadow: 0 8px 28px rgba(0,0,0,0.10);
+    padding: 0.4in 0.45in 0.55in;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.14);
     page-break-after: always;
     position: relative;
     overflow: hidden;
   }
   .page:last-of-type { page-break-after: auto; }
 
-  /* ---------- Headers ---------- */
-  .page-banner {
-    text-align: center;
-    border-bottom: 4px dashed #ff8fab;
-    padding-bottom: 14px;
-    margin-bottom: 22px;
-  }
-  .page-banner .eyebrow {
-    display: inline-block;
-    background: linear-gradient(90deg,#7c5cff,#5ab0ff);
+  /* ---------- Bold Header Block ---------- */
+  .masthead {
     color: #fff;
+    border-radius: 22px;
+    padding: 22px 26px;
+    margin-bottom: 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .masthead.blue   { background: var(--blue); }
+  .masthead.green  { background: var(--green); }
+  .masthead.red    { background: var(--red); }
+  .masthead .kicker {
     font-size: 12px;
-    letter-spacing: 2px;
+    font-weight: 800;
+    letter-spacing: 3px;
     text-transform: uppercase;
-    font-weight: 700;
-    padding: 5px 16px;
+    opacity: 0.85;
+    margin: 0 0 6px;
+  }
+  .masthead h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 900;
+    line-height: 1.05;
+    letter-spacing: -0.5px;
+  }
+  .masthead p { margin: 8px 0 0; font-size: 14px; font-weight: 600; opacity: 0.95; }
+  .masthead .blob {
+    position: absolute;
+    right: -30px; top: -30px;
+    width: 130px; height: 130px;
+    background: rgba(255,255,255,0.14);
+    border-radius: 50%;
+  }
+  .masthead .blob.two {
+    right: 60px; top: 50px; width: 70px; height: 70px;
+    background: rgba(255,255,255,0.10);
+  }
+
+  /* ---------- Section labels ---------- */
+  .block-label {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 900;
+    padding: 8px 18px;
     border-radius: 999px;
-    margin-bottom: 10px;
-  }
-  .page-banner h1 {
-    margin: 6px 0 4px;
-    font-size: 30px;
-    color: #3a2e7a;
-  }
-  .page-banner p { margin: 0; color: #6b6b6b; font-size: 14px; }
-
-  h2.section-title {
-    font-size: 22px;
-    color: #2c7a4b;
     margin: 0 0 16px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
+    color: #fff;
   }
+  .block-label.blue  { background: var(--blue); }
+  .block-label.green { background: var(--green); }
+  .block-label.red   { background: var(--red); }
 
-  /* ---------- Checklist ---------- */
+  /* ---------- Checklist (chunky color blocks) ---------- */
   .checklist {
     list-style: none;
     padding: 0;
     margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
   .checklist li {
     display: flex;
     align-items: center;
-    gap: 14px;
-    background: #f1f8ff;
-    border: 2px solid #d3e7ff;
-    border-radius: 12px;
-    padding: 14px 16px;
-    margin-bottom: 12px;
+    gap: 16px;
+    background: #f3f6fb;
+    border-radius: 16px;
+    padding: 16px 18px;
     font-size: 17px;
+    font-weight: 700;
   }
-  .checklist li .box {
-    flex: 0 0 26px;
-    height: 26px;
-    border: 3px solid #5ab0ff;
-    border-radius: 6px;
-    background: #fff;
+  .checklist li .tile {
+    flex: 0 0 50px;
+    height: 50px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: #fff;
   }
-  .checklist li .emoji { font-size: 24px; flex: 0 0 28px; text-align: center; }
-  .checklist li .label { flex: 1; }
-  .checklist li small { display:block; color:#7a7a7a; font-size:13px; font-weight:normal; }
+  .checklist li:nth-child(1) .tile { background: var(--green); }
+  .checklist li:nth-child(2) .tile { background: var(--blue); }
+  .checklist li:nth-child(3) .tile { background: var(--yellow); }
+  .checklist li:nth-child(4) .tile { background: var(--red); }
+  .checklist li:nth-child(5) .tile { background: var(--blue); }
+  .checklist li:nth-child(6) .tile { background: var(--green); }
+  .checklist li:nth-child(7) .tile { background: var(--ink); }
 
-  .adult-warning {
-    background: #fff4e5;
-    border: 2px solid #ffb454;
-    color: #9a5b00;
+  .checklist li .label { flex: 1; }
+  .checklist li small { display:block; color:#5e6675; font-size:13px; font-weight:600; margin-top:2px; }
+  .checklist li .check {
+    flex: 0 0 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #fff;
+    border: 3px solid #c4cedd;
   }
+
   .badge-adult {
-    background: #ff5252;
+    background: var(--red);
     color: #fff;
     font-size: 11px;
-    font-weight: 700;
+    font-weight: 900;
     letter-spacing: 1px;
-    padding: 3px 9px;
+    padding: 4px 10px;
     border-radius: 999px;
     text-transform: uppercase;
     margin-left: 6px;
     white-space: nowrap;
+    vertical-align: middle;
   }
 
   /* ---------- Steps ---------- */
   .layout-two {
     display: flex;
-    gap: 22px;
+    gap: 20px;
     align-items: flex-start;
   }
-  .steps-col { flex: 1.4; }
+  .steps-col { flex: 1.45; }
   .side-col  { flex: 1; }
 
   ol.steps {
@@ -136,161 +179,182 @@
   ol.steps li {
     counter-increment: step;
     position: relative;
-    padding: 12px 12px 12px 52px;
-    margin-bottom: 10px;
-    background: #f6fbf6;
-    border: 2px solid #d7eedd;
-    border-radius: 12px;
-    font-size: 16px;
-    font-weight: 600;
+    padding: 13px 14px 13px 56px;
+    margin-bottom: 9px;
+    background: #f3f6fb;
+    border-radius: 14px;
+    font-size: 15.5px;
+    font-weight: 700;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
   }
   ol.steps li::before {
     content: counter(step);
     position: absolute;
-    left: 12px;
+    left: 10px;
     top: 50%;
     transform: translateY(-50%);
-    width: 30px;
-    height: 30px;
-    background: #2c7a4b;
+    width: 36px;
+    height: 36px;
+    background: var(--green);
     color: #fff;
-    border-radius: 50%;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 16px;
-    font-weight: 700;
+    font-size: 18px;
+    font-weight: 900;
   }
 
-  /* ---------- Callout / Sidebar boxes ---------- */
+  /* ---------- Age callout blocks ---------- */
   .callout {
-    border-radius: 14px;
-    padding: 14px 16px;
+    border-radius: 18px;
+    padding: 16px 18px;
     margin-bottom: 16px;
-    border: 2px solid;
+    color: #fff;
   }
   .callout h3 {
-    margin: 0 0 8px;
+    margin: 0 0 10px;
     font-size: 16px;
+    font-weight: 900;
     display: flex;
     align-items: center;
     gap: 8px;
   }
-  .callout ul { margin: 0; padding-left: 20px; font-size: 14px; }
-  .callout ul li { margin-bottom: 5px; }
+  .callout ul { margin: 0; padding-left: 20px; font-size: 13.5px; font-weight: 600; }
+  .callout ul li { margin-bottom: 6px; }
   .callout .age-tag {
     font-size: 11px;
-    font-weight: 700;
-    padding: 2px 8px;
+    font-weight: 900;
+    padding: 3px 9px;
     border-radius: 999px;
+    background: rgba(255,255,255,0.25);
     color: #fff;
   }
-
-  .callout.tot   { background: #fff0f6; border-color: #ff8fab; }
-  .callout.tot .age-tag { background:#ff5c8a; }
-  .callout.kid   { background: #eef4ff; border-color: #7c9cff; }
-  .callout.kid .age-tag { background:#5a72ff; }
+  .callout.tot { background: var(--red); }
+  .callout.kid { background: var(--blue); }
 
   .troubleshoot {
     margin-top: 18px;
-    background: #fffbea;
-    border: 2px dashed #f2c94c;
-    border-radius: 14px;
-    padding: 14px 18px;
+    background: var(--ink);
+    border-radius: 18px;
+    padding: 18px 20px;
+    color: #fff;
   }
-  .troubleshoot h3 { margin: 0 0 10px; font-size: 16px; color:#8a6d00; }
+  .troubleshoot h3 { margin: 0 0 12px; font-size: 17px; font-weight: 900; }
   .troubleshoot .tips {
     display: flex;
-    gap: 14px;
+    gap: 12px;
     flex-wrap: wrap;
   }
   .troubleshoot .tip {
     flex: 1;
-    min-width: 160px;
-    background: #fff;
-    border: 1px solid #f0dd9a;
-    border-radius: 10px;
-    padding: 10px 12px;
-    font-size: 13.5px;
+    min-width: 150px;
+    background: rgba(255,255,255,0.10);
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 13px;
+    font-weight: 600;
   }
-  .troubleshoot .tip strong { display:block; color:#b07c00; margin-bottom:3px; }
+  .troubleshoot .tip strong {
+    display:block;
+    margin-bottom:4px;
+    font-size: 13.5px;
+    font-weight: 900;
+  }
+  .troubleshoot .tip.t1 strong { color: var(--yellow); }
+  .troubleshoot .tip.t2 strong { color: var(--green); }
+  .troubleshoot .tip.t3 strong { color: #6fb0ff; }
 
   /* ---------- Science Log ---------- */
   .name-date {
     display: flex;
-    gap: 18px;
-    margin-bottom: 20px;
+    gap: 16px;
+    margin-bottom: 18px;
   }
   .name-date .field {
     flex: 1;
     display: flex;
-    align-items: baseline;
-    gap: 8px;
-    font-weight: 700;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
     font-size: 16px;
-    color: #3a2e7a;
+    background: #f3f6fb;
+    border-radius: 12px;
+    padding: 10px 14px;
   }
   .name-date .line {
     flex: 1;
-    border-bottom: 2.5px solid #b8b8d8;
-    height: 22px;
+    border-bottom: 3px solid #c4cedd;
+    height: 20px;
   }
 
-  .log-section { margin-bottom: 16px; }
+  .log-section { margin-bottom: 14px; }
   .log-section .log-head {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
     font-size: 16px;
-    font-weight: 700;
-    color: #2c7a4b;
-    margin-bottom: 8px;
+    font-weight: 900;
+    color: #fff;
+    margin-bottom: 9px;
+    padding: 7px 16px;
+    border-radius: 999px;
   }
+  .log-section.s1 .log-head { background: var(--red); }
+  .log-section.s2 .log-head { background: var(--blue); }
+  .log-section.s3 .log-head { background: var(--green); }
+  .log-section.s4 .log-head { background: var(--ink); }
   .log-section .num {
-    background: #2c7a4b;
+    background: rgba(255,255,255,0.28);
     color: #fff;
     width: 24px; height: 24px;
-    border-radius: 50%;
+    border-radius: 8px;
     display:inline-flex; align-items:center; justify-content:center;
     font-size: 13px;
+    font-weight: 900;
   }
   .write-line {
-    border-bottom: 2px dotted #c4c4d6;
+    border-bottom: 3px dotted #c4cedd;
     height: 26px;
     margin-bottom: 8px;
   }
   .draw-box {
-    border: 3px solid #d3e7ff;
-    border-radius: 12px;
-    background:
-      linear-gradient(#fbfdff 0 0) padding-box;
+    border: 4px solid #e1e7f0;
+    border-radius: 16px;
+    background: #fbfcfe;
     width: 100%;
+    position: relative;
   }
-  .draw-box.tall  { height: 2.1in; }
-  .draw-box.short { height: 1.55in; }
+  .draw-box.tall  { height: 2.05in; }
+  .draw-box.short { height: 1.5in; }
   .draw-box .hint {
-    color:#bfcfe6;
+    color:#aeb9ca;
     font-size: 12px;
-    padding: 8px 12px;
+    font-weight: 700;
+    padding: 10px 14px;
     font-style: italic;
   }
 
   .footer-note {
     position: absolute;
-    bottom: 0.28in;
+    bottom: 0.24in;
     left: 0;
     right: 0;
     text-align: center;
     font-size: 11px;
-    color: #b0b0b0;
+    font-weight: 700;
+    color: #aab3c2;
   }
 
   /* ---------- Screen-only helper ---------- */
   .print-tip {
     max-width: 7.5in;
-    margin: 16px auto 0;
+    margin: 18px auto 0;
     font-size: 13px;
-    color: #6b6b6b;
+    font-weight: 600;
+    color: #4a5160;
     text-align: center;
   }
 
@@ -299,60 +363,72 @@
     .page {
       box-shadow: none;
       margin: 0;
-      border-radius: 0;
       width: auto;
       min-height: auto;
     }
     .print-tip { display: none; }
+    .masthead, .callout, .troubleshoot, .block-label,
+    .checklist li .tile, .log-section .log-head, ol.steps li::before {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
   }
 </style>
 </head>
 <body>
 
-<p class="print-tip">💡 Tip: Press <strong>Ctrl/Cmd + P</strong>, choose “Save as PDF,” set margins to Default, and enable “Background graphics” for full color.</p>
+<p class="print-tip">💡 Press <strong>Ctrl/Cmd + P</strong> → choose “Save as PDF,” set margins to Default, and turn ON “Background graphics” for the full color blocks.</p>
 
 <!-- ============ PAGE 1: KITCHEN INVENTORY CHECKLIST ============ -->
 <section class="page">
-  <div class="page-banner">
-    <span class="eyebrow">Split-Stem Flower Color Experiment</span>
-    <h1>🌸 Kitchen Inventory Checklist 🌸</h1>
+  <div class="masthead green">
+    <span class="blob"></span><span class="blob two"></span>
+    <p class="kicker">Split-Stem Flower Color Experiment</p>
+    <h1>Kitchen Inventory<br>Checklist 🧺</h1>
     <p>Gather everything tonight before we begin — check each box as you go!</p>
   </div>
 
-  <h2 class="section-title">🧺 What We Need</h2>
+  <span class="block-label green">🌼 What We Need</span>
 
   <ul class="checklist">
     <li>
-      <span class="box"></span><span class="emoji">🌼</span>
+      <span class="tile">🌼</span>
       <span class="label">1 healthy <strong>white Dianthus or carnation</strong>
         <small>Pick one with a thick, sturdy stem.</small></span>
+      <span class="check"></span>
     </li>
     <li>
-      <span class="box"></span><span class="emoji">🥤</span>
+      <span class="tile">🥤</span>
       <span class="label">2 narrow cups <strong>or small test tubes</strong></span>
+      <span class="check"></span>
     </li>
     <li>
-      <span class="box"></span><span class="emoji">🎨</span>
+      <span class="tile">🎨</span>
       <span class="label">2 vibrant food coloring colors
         <small>We suggest Blue 💙 and Red ❤️</small></span>
+      <span class="check"></span>
     </li>
-    <li class="adult-warning">
-      <span class="box"></span><span class="emoji">✂️</span>
+    <li>
+      <span class="tile">✂️</span>
       <span class="label">Sharp knife or scissors
         <span class="badge-adult">Adult Only</span>
         <small>A grown-up makes every cut.</small></span>
+      <span class="check"></span>
     </li>
     <li>
-      <span class="box"></span><span class="emoji">🩹</span>
+      <span class="tile">🩹</span>
       <span class="label">Tape <strong>or a rubber band</strong></span>
+      <span class="check"></span>
     </li>
     <li>
-      <span class="box"></span><span class="emoji">💧</span>
+      <span class="tile">💧</span>
       <span class="label">Warm water</span>
+      <span class="check"></span>
     </li>
     <li>
-      <span class="box"></span><span class="emoji">🖨️</span>
+      <span class="tile">🖨️</span>
       <span class="label">A printer <strong>+ a clipboard & crayons for the kids</strong></span>
+      <span class="check"></span>
     </li>
   </ul>
 
@@ -361,21 +437,22 @@
 
 <!-- ============ PAGE 2: STEP-BY-STEP ACTIVITY GUIDE ============ -->
 <section class="page">
-  <div class="page-banner">
-    <span class="eyebrow">Split-Stem Flower Color Experiment</span>
-    <h1>🔬 Step-by-Step Activity Guide 🔬</h1>
+  <div class="masthead blue">
+    <span class="blob"></span><span class="blob two"></span>
+    <p class="kicker">Split-Stem Flower Color Experiment</p>
+    <h1>Step-by-Step<br>Activity Guide 🔬</h1>
     <p>Follow the numbered steps — then peek at the age tips beside them!</p>
   </div>
 
   <div class="layout-two">
     <div class="steps-col">
-      <h2 class="section-title">🌈 The Steps</h2>
+      <span class="block-label green">🌈 The Steps</span>
       <ol class="steps">
         <li>Fill both cups with warm water.</li>
         <li>Add 25+ drops of color to each cup.</li>
         <li>Stir until colors look bold.</li>
-        <li>👩 Adult: split the stem up the middle.</li>
-        <li>👩 Adult: trim the base at a 45° angle.</li>
+        <li>Adult: split the stem up the middle.</li>
+        <li>Adult: trim the base at a 45° angle.</li>
         <li>Place one stem half in each color.</li>
         <li>Tape the cups together to stay upright.</li>
         <li>Draw your flower now (Hour 0).</li>
@@ -385,7 +462,7 @@
 
     <div class="side-col">
       <div class="callout tot">
-        <h3>🧸 <span class="age-tag">Age 2.5</span> Sensory & Senses</h3>
+        <h3>🧸 <span class="age-tag">Age 2.5</span> Sensory</h3>
         <ul>
           <li>Count the color drops out loud: 1, 2, 3…</li>
           <li>Let her stir the water and watch it swirl.</li>
@@ -395,12 +472,12 @@
       </div>
 
       <div class="callout kid">
-        <h3>📓 <span class="age-tag">Age 6.5</span> Hypothesis & Tracking</h3>
+        <h3>📓 <span class="age-tag">Age 6.5</span> Tracking</h3>
         <ul>
           <li>Guess the result before you start.</li>
           <li>Measure & count the drops precisely.</li>
           <li>Log each check-in time on the worksheet.</li>
-          <li>Talk about <strong>capillary action</strong> — water climbs the stem like a straw!</li>
+          <li>Learn <strong>capillary action</strong> — water climbs the stem like a straw!</li>
         </ul>
       </div>
     </div>
@@ -409,15 +486,15 @@
   <div class="troubleshoot">
     <h3>🛠️ Quick Troubleshooting</h3>
     <div class="tips">
-      <div class="tip">
+      <div class="tip t1">
         <strong>💧 Use Warm Water</strong>
         Warm water travels up the stem faster than cold.
       </div>
-      <div class="tip">
+      <div class="tip t2">
         <strong>🎨 Go Bold: 25+ Drops</strong>
         Heavy color makes the petals change clearly.
       </div>
-      <div class="tip">
+      <div class="tip t3">
         <strong>✂️ Cut at 45° Under Water</strong>
         An angled, underwater cut stops air bubbles from blocking the stem.
       </div>
@@ -429,37 +506,38 @@
 
 <!-- ============ PAGE 3: PRINTABLE SCIENCE LOG ============ -->
 <section class="page">
-  <div class="page-banner">
-    <span class="eyebrow">My Science Notebook</span>
-    <h1>📝 Flower Power Science Log 📝</h1>
+  <div class="masthead red">
+    <span class="blob"></span><span class="blob two"></span>
+    <p class="kicker">My Science Notebook</p>
+    <h1>Flower Power<br>Science Log 📝</h1>
     <p>Be a real scientist — guess, watch, and draw what happens!</p>
   </div>
 
   <div class="name-date">
-    <div class="field">Name: <span class="line"></span></div>
-    <div class="field">Date: <span class="line"></span></div>
+    <div class="field">Name <span class="line"></span></div>
+    <div class="field">Date <span class="line"></span></div>
   </div>
 
-  <div class="log-section">
+  <div class="log-section s1">
     <div class="log-head"><span class="num">1</span>🤔 My Hypothesis (My Best Guess)</div>
     <div class="write-line"></div>
     <div class="write-line"></div>
   </div>
 
-  <div class="log-section">
+  <div class="log-section s2">
     <div class="log-head"><span class="num">2</span>⏱️ The Setup — Hour 0</div>
     <div class="draw-box tall"><span class="hint">Draw your fresh white flower and the colored cups…</span></div>
   </div>
 
-  <div class="log-section">
+  <div class="log-section s3">
     <div class="log-head"><span class="num">3</span>🔎 First Check-In — Hour 2</div>
     <div class="draw-box short"><span class="hint">Draw or write what you notice now…</span></div>
   </div>
 
-  <div class="log-section">
+  <div class="log-section s4">
     <div class="log-head"><span class="num">4</span>🌅 Final Result — Next Morning</div>
     <div class="draw-box short"><span class="hint">Draw your bi-color flower!</span></div>
-    <div class="log-head" style="margin-top:10px;font-size:14px;">✨ What I learned:</div>
+    <div class="write-line" style="margin-top:12px;"><strong style="font-weight:900;">✨ What I learned:</strong></div>
     <div class="write-line"></div>
   </div>
 
