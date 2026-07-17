@@ -183,7 +183,7 @@
 
 **Session:** Mon 7/20, 3:30–5:00 PM · co-hosted with Laurie · 10 active tables · 69 expected (room seats 70) · Tour Guides pre-assigned
 **Sources:** Supplies Checklist + Room & Session Setup Checklist (both folded in below)
-⚠️ *Both checklists cover the Monday welcome session — if your second session has its own supplies, send that list too.*
+➡️ *Your second session ("Matching Needs to the Individual," Tue 7/21) is Section 5 — its print jobs share TODAY's 1 PM deadline.*
 
 ### 🚨 CRITICAL PATH A — PRINT at home before 1 PM TODAY (Fri 7/17)
 
@@ -286,4 +286,100 @@
 - [ ] 4:46 Finale (10) — Tour Guides deal the large index cards at Return Home; write BIG
 - [ ] 4:56 Close — route tally: 6 champions + Tour Guide thank-yous pick prizes (4)
 
-**How to use this on your phone:** work top-down. The two 🚨 sections block your 1 PM departure — printing has a Chicago FedEx fallback, packing does not. Cut & prep is your weekend job at Mom's; Monday's section is your day-of run list.
+---
+
+## 5. 📋 Conference Prep Tracker — "Matching Needs to the Individual" (RSM Core Day 2)
+
+**Session:** Tue 7/21 · **8:00 AM HARD START** (the opener starts the clock — no waiting)
+**Setup:** 6 teams · 4 rooms — Room 1 general session, Rooms 2–4 breakouts (teams stay put, professors rotate) · envelope colors: purple 01 · teal 02 · gold 03 · magenta 04
+**Source:** Session Setup Guide (Parts 1–3 folded in below)
+
+### 🚨 CRITICAL PATH — COLOR print at home before 1 PM TODAY (Fri 7/17)
+
+*You chose home printing — color laser, and have a spare color cartridge handy (purple headers + red seals are ink-heavy).*
+
+| ✔ | Print job | Copies / stock | Status |
+|---|---|---|---|
+| ☐ | Envelope Labels — Avery 5263 print file | 4 label sheets (= 28 envelopes: 6 teams + 1 spare kit; 8 labels/sheet) | Not started |
+| ☐ | Table tents | 6 (1/team) on 65–100 lb cover cardstock — must stand | Not started |
+| ☐ | Door signs (Room 1–4) | 4 on cardstock | Not started |
+| ☐ | Cohort-color / wayfinding signs | As needed | Not started |
+| ☐ | Envelope contents — each room's Code-Breaker Sheet + worksheet (per the Room 1–4 Table Setup guides) | Enough for 28 envelopes (7 kits × 4 rooms) | Not started |
+| ☐ | Facilitator Guides + Scorekeeper Sheets | Sorted by professor pair | Not started |
+| ☐ | Team-kit loose sheets + LEARN/Pillars & scoreboard deck on your USB backup | Per Table Setup guides | Not started |
+
+**Avery 5263 print settings (from the guide):**
+- [ ] Print from Adobe Acrobat desktop at **Actual Size** — never "Fit" or "Shrink to printable area"
+- [ ] Paper size Letter · Borderless OFF · paper type "matte" or "labels" if offered
+- [ ] Feed label sheets one at a time from the multipurpose/bypass tray
+- [ ] Test on plain paper first — overlay on a label sheet against the light to confirm alignment
+- [ ] Never re-run a label sheet through the printer twice
+
+### 🚨 CRITICAL PATH — PACK in the car before 1 PM TODAY
+
+| ✔ | Item | Notes | Status |
+|---|---|---|---|
+| ☐ | All Session 2 printed stacks above | Keep separate from the Monday-session boxes | Not started |
+| ☐ | 9×12 booklet/catalog envelopes — 28 + 4 spares | Manila or white; holds Letter flat | Not started |
+| ☐ | Leftover Avery 5263 stock + ~15 sheets white cardstock | Spares for reprints in Chicago | Not started |
+| ☐ | ~30 pens (box of 25–50) | Scribes' pens — separate from the welcome session's 80 | Not started |
+| ☐ | 6 sticky-note pads | 1 per table | Not started |
+| ☐ | Painter's tape / mounting putty — 1 roll | Can share the roll already packed for Monday | Not started |
+| ☐ | Glue stick + scissors | Only needed if any labels end up plain-paper cut-and-tape | Not started |
+| ☐ | Grand prize + tokens | Only if YOU'RE transporting them — guide says "on site, stored out of sight" | Not started |
+
+### 📅 WEEKEND at Mom's — stuff, seal & label envelopes
+
+| ✔ | Task | Deadline | Status |
+|---|---|---|---|
+| ☐ | Stuff each envelope: that room's Code-Breaker Sheet + worksheet | Sat–Sun 7/18–19 | Not started |
+| ☐ | Seal envelopes, THEN apply labels (never label first) | Sat–Sun | Not started |
+| ☐ | Label placement: flap-side up, horizontally centered, 1 in below top edge; smooth from center outward | Sat–Sun | Not started |
+| ☐ | Match label color to room documents — purple 01 · teal 02 · gold 03 · magenta 04 | Sat–Sun | Not started |
+| ☐ | Bundle each team's 4 labeled envelopes + loose sheets + table tent | Sun 7/19 | Not started |
+
+### 🌙 MONDAY NIGHT 7/20 — stage everything (after the welcome session wraps at 5:00)
+
+- [ ] All four rooms unlocked, cleaned, set to the right table count
+- [ ] All printing done; per-team envelopes packed, sealed, labeled
+- [ ] Team kits assembled (tent + loose sheets + 4 sealed envelopes), grouped by table
+- [ ] Door signs (Rooms 1–4) + cohort-color/wayfinding signs staged for hanging
+- [ ] Facilitator Guides + Scorekeeper Sheets sorted by professor pair
+- [ ] Grand prize + tokens on site, stored out of sight
+
+### 🗓 TUESDAY 7/21 — morning-of run list (8:00 hard start)
+
+**~7:00 (60 min out) — walk all four rooms; fix gaps now, not at 8:00:**
+
+*Room 1 (general session — opener, debrief, close):*
+- [ ] One table per team, full kit + standing table tent, set per Room 1 Table Setup guide
+- [ ] Tables grouped by cohort so each cohort's walk to its breakout is obvious
+- [ ] "Room 1" door sign posted; stage/lectern set for the professor opener read
+- [ ] Screen up; LEARN/Pillars slides + scoreboard loaded and tested
+- [ ] Host has Run-of-Show + room-wide countdown timer on the main screen
+- [ ] Readiness Lab station ready for the opener (all teams work it at their tables)
+
+*Rooms 2–4 (breakouts — Room 2 = Cohort A · Room 3 = Cohort B · Room 4 = Cohort C; tick all three):*
+- [ ] Tables + chairs set for the cohort's teams — R2 ☐ R3 ☐ R4 ☐
+- [ ] Door sign posted outside — R2 ☐ R3 ☐ R4 ☐
+- [ ] Countdown timer set for 15-minute rounds — R2 ☐ R3 ☐ R4 ☐
+- [ ] Clear surface/small table for the rotating DM — R2 ☐ R3 ☐ R4 ☐
+- [ ] Spare pens + sticky notes on the cohort's tables — R2 ☐ R3 ☐ R4 ☐
+- [ ] Remember: nothing in a breakout room moves between rounds — only the professor DM walks in
+
+**~7:20 (40 min out) — facilitator pre-brief (20–30 min):**
+- [ ] Hand each DM their Facilitator Guide + Scorekeeper Sheet
+- [ ] Facilitator Guides OFF participant tables — facilitator-only at all times
+- [ ] Rotation clear: who's in which room each round, who signs off codes
+- [ ] Scoring rules clear · hard stops clear · opener starts the clock at 8:00 sharp
+
+**~7:45 (15 min out) — AV check:**
+- [ ] Slides advance, timer works, mics live, scoreboard showing
+- [ ] Envelopes on every table, **unopened**
+
+**Doors open:**
+- [ ] Reps find pre-set tables by table tent — everything already in place for the 8:00 hard start
+
+---
+
+**How to use this on your phone:** work top-down. Every 🚨 section (in BOTH sessions) blocks your 1 PM departure — printing has a Chicago FedEx fallback, packing does not. Cut/stuff/seal is your weekend job at Mom's; Section 4's Monday list and Section 5's Monday-night + Tuesday-morning lists are your day-of run sheets. Heads up: Monday is your big day — welcome session 3:30–5:00, then staging the four Tuesday rooms that evening.
