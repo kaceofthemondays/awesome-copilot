@@ -179,40 +179,111 @@
 
 ---
 
-## 4. 📋 Conference Prep Tracker (Pearson RSM — sessions you're leading/hosting)
+## 4. 📋 Conference Prep Tracker — "First Stop: Chicago" Welcome Session
 
-### 🚨 CRITICAL PATH — must finish BEFORE leaving the house at 1 PM TODAY (Fri 7/17)
+**Session:** Mon 7/20, 3:30–5:00 PM · co-hosted with Laurie · 10 active tables · 69 expected (room seats 70) · Tour Guides pre-assigned
+**Sources:** Supplies Checklist + Room & Session Setup Checklist (both folded in below)
+⚠️ *Both checklists cover the Monday welcome session — if your second session has its own supplies, send that list too.*
+
+### 🚨 CRITICAL PATH A — PRINT at home before 1 PM TODAY (Fri 7/17)
+
+*Fallback: FedEx Office in Chicago by Saturday — but the cardstock jobs are far easier at home.*
+
+| ✔ | Print job | Copies / stock | Status |
+|---|---|---|---|
+| ☐ | Facilitator Pack (Run Sheet + Cues + Finale runbook) | 3 — Kacey, Laurie, AV backup | Not started |
+| ☐ | Room map | 3 — 2 facilitators + setup crew | Not started |
+| ☐ | Tour Guide Card | 11 on **cardstock** (1/table + spare) | Not started |
+| ☐ | Tourist itinerary + scorecards (60) | 1 set on **cardstock** | Not started |
+| ☐ | Deep Dish Strips (final list is locked) | 10 | Not started |
+| ☐ | Deep Dish Defaults card (2-up) | 5 (cut in half later → 1/table) | Not started |
+| ☐ | "Reserved for the Tour Guide" chair tents | 10 | Not started |
+| ☐ | Table Number Tents | 10 on **cardstock** | Not started |
+| ☐ | Spare Seat Cards | sheet(s) → cut 10 | Not started |
+| ☐ | Write It Print Sheet (Decks A + B) | 11 on **cardstock** | Not started |
+| ☐ | Guess It Print Sheet (Deck C) | print ONCE — keep sorted by table | Not started |
+| ☐ | Table Game Kit rules sheet | 11 on paper | Not started |
+
+### 🚨 CRITICAL PATH B — PACK in the car before 1 PM TODAY (no fallback — if it's not in the car, it's not at the conference)
+
+| ✔ | Item | Notes | Status |
+|---|---|---|---|
+| ☐ | **All printed stacks from Critical Path A** | Keep Deck C sorted by table | Not started |
+| ☐ | 300 blank 3.5×2 business cards | Write It answer cards — already in hand; 240 needed, 300 = margin | Not started |
+| ☐ | 80 large index cards | Finale reveal — keep SEPARATE from table stock | Not started |
+| ☐ | 1 pack 3×5 index cards | Write It backup/refill | Not started |
+| ☐ | ~80 pens | 8 per table | Not started |
+| ☐ | Painter's tape | You'll test a chair so cards release cleanly | Not started |
+| ☐ | All 32 prizes: 20 luggage tags + 12 koozies | 6 route champions + 10 Tour Guide thank-yous | Not started |
+| ☐ | Scissors / paper cutter + zip bags + rubber bands | For the cut & prep work at Mom's this weekend | Not started |
+| ☐ | Clicker + HDMI/USB-C adapters (+ spare batteries) | Two mirrored screens Monday | Not started |
+| ☐ | Power strip / extension cord | | Not started |
+| ☐ | Markers, sticky notes, Sharpies, spare tape | General facilitation kit | Not started |
+| ☐ | USB flash drive with final "First Stop: Chicago" deck | Wi-Fi/AV backup | Not started |
+
+### 📅 WEEKEND — cut, prep & comms at Mom's (finish by Sun 7/19 night)
 
 | ✔ | Task | Deadline | Status |
 |---|---|---|---|
-| ☐ | **Print session handouts** at home | Today, before 1 PM | Not started |
-| ☐ | **Print signage / name tents** (fallback: FedEx Office in Chicago by Sun) | Today, before 1 PM | Not started |
-| ☐ | **Print agenda / run-of-show copies** (fallback: hotel business center Sun night) | Today, before 1 PM | Not started |
-| ☐ | **Pack facilitation supplies** — markers, sticky notes, flip-chart pads, tape, pens | Today, before 1 PM | Not started |
-| ☐ | **Pack clicker + HDMI/USB-C adapters** (+ spare clicker batteries!) | Today, before 1 PM | Not started |
-| ☐ | **Pack power strip / extension cord** | Today, before 1 PM | Not started |
-| ☐ | **Pack prizes / swag / giveaways** | Today, before 1 PM | Not started |
-| ☐ | **Cross-check packed supplies against your two session supply checklists** (send them to me and I'll fold each item into this tracker) | Today, before 1 PM | Waiting on lists |
+| ☐ | Cut the 60 itinerary cards; **confirm each Home line** before taping | Sat 7/18 | Not started |
+| ☐ | Cut Deck C — keep each table's 24-card stack together | Sat 7/18 | Not started |
+| ☐ | Cut Decks A + B into sets (one per table + spare) | Sat 7/18 | Not started |
+| ☐ | Cut Deep Dish Strips, fold once, one stack per table | Sat 7/18 | Not started |
+| ☐ | Cut Defaults cards in half; fold chair tents + table tents | Sat 7/18 | Not started |
+| ☐ | Bag each Guess It stack and each Deck A+B set, how-to card taped on front | Sat 7/18 | Not started |
+| ☐ | **Email each Tour Guide**: welcome-game overview + a copy of the Tour Guide Card | Sat 7/18 evening | Not started |
+| ☐ | Build **10 identical per-table kits** (see contents below) | Sun 7/19 | Not started |
+| ☐ | Upload final deck to conference portal / shared drive | Sun 7/19, 9 PM | Not started |
+| ☐ | Reply to any Tour Guide questions | Sun 7/19 night | Not started |
 
-**💡 Suggested adds you may not be thinking of (pack today if you own them):**
-- [ ] Painter's/gaffer tape (hang signage without wrecking hotel walls)
-- [ ] Blank name tags + a few spare lanyards
-- [ ] Small Bluetooth speaker (welcome activity/game energy + music)
-- [ ] Timer or plan to use phone timer for the game rounds
-- [ ] USB flash drive with final decks (Wi-Fi/AV backup)
-- [ ] Notecards + Sharpies (game scoring, table numbers, improvising)
-- [ ] Scissors + a few binder clips / rubber bands
-- [ ] Bags or a box to organize prizes by session
-- [ ] Raffle tickets (if any giveaway is a drawing)
-- [ ] Long charging cable + hand sanitizer for your hosting table
+**Per-table kit contents (×10 identical stacks):**
+- [ ] Guess It stack (24 cards) — matched to that specific table
+- [ ] Decks A + B (Category + Condition)
+- [ ] Deep Dish stack + Defaults card (+ optional container)
+- [ ] ~35 blank index cards + 8 pens
+- [ ] Tour Guide Card + folded chair tent
 
-### 📅 On-the-road & weekend tasks (doable from Mom's / the hotel)
+### 🗓 MONDAY 7/20 — Room & session setup (tape cards by 3:00 · doors before 3:30 · session 3:30–5:00)
 
-| ✔ | Task | Deadline | Status |
-|---|---|---|---|
-| ☐ | **Email the assigned tour guides** — overview of how the welcome-activity game works (their roles, flow, timing, what they hand out) | Sat 7/18 evening (gives them Sunday to read it) | Not started |
-| ☐ | **Upload final deck(s) to conference portal / shared drive** | Sun 7/19, 9 PM (before Monday sessions) | Not started |
-| ☐ | Reply to any tour-guide questions before the welcome activity | Sun 7/19 night | Not started |
-| ☐ | Stage supplies + test clicker/adapters in the session room (or Sunday night in your hotel room) | Mon 7/20, before first session | Not started |
+**Room layout — done by 3:00 PM:**
+- [ ] Two screens/projectors at front, mirrored
+- [ ] 10 active tables placed and numbered 1–10 per the room map
+- [ ] Supply table set to the side — no participant seating
+- [ ] Contingency/accessibility table placed and held open
+- [ ] 8 chairs at every active table (1 Tour Guide + 6 travelers); remove other spares
 
-**How to use this on your phone:** work top-down. Everything in the 🚨 table blocks your 1 PM departure — if you're running out of time, the printing tasks have Chicago fallbacks noted, but the *packing* tasks have no fallback: if it's not in the car, it's not at the conference.
+**Tape cards & stage each table (×10):**
+- [ ] Folded chair tent on the Tour Guide seat — **no under-seat card there**
+- [ ] 6 Tourist itinerary cards taped under traveler seats — matching home table
+- [ ] Spare Seat Card under the chair beside the Tour Guide at every table
+- [ ] Exactly ONE Home Slice card per table (verify the Home line)
+- [ ] Guess It stack (24, matching table) + Decks A+B baggies in front of Tour Guide's seat
+- [ ] Deep Dish stack, index cards, pens in table center · Defaults card with the Tour Guide Card
+- [ ] Test a chair — taped cards release cleanly
+
+**AV & stage:**
+- [ ] "First Stop: Chicago" deck loaded and mirrored to both screens
+- [ ] Advance control + timers tested — countdowns are click-to-start (click pauses, double-click resets)
+- [ ] Title slide up as doors open; locate room-lights control (volume-reset cue)
+
+**Doors — 3:00 to 3:30:**
+- [ ] All 10 Tour Guides seated in marked seats before 3:30
+- [ ] Nobody mentions the under-seat cards yet 🤫
+- [ ] Late arrivals → walked to the emptiest table
+- [ ] All 32 prizes staged at the front **before 4:45**
+
+**Run of show — check off live:**
+- [ ] 3:30 Settle + handoff (5)
+- [ ] 3:35 Reveal + demo both games (11)
+- [ ] 3:46 Round 1 — home table (12)
+- [ ] 3:58 Rotation 1 (3)
+- [ ] 4:01 Round 2 (12)
+- [ ] 4:13 Rotation 2 (3)
+- [ ] 4:16 Round 3 (12)
+- [ ] 4:28 Rotation 3 (3)
+- [ ] 4:31 Round 4 (12)
+- [ ] 4:43 Return home (3)
+- [ ] 4:46 Finale (10) — Tour Guides deal the large index cards at Return Home; write BIG
+- [ ] 4:56 Close — route tally: 6 champions + Tour Guide thank-yous pick prizes (4)
+
+**How to use this on your phone:** work top-down. The two 🚨 sections block your 1 PM departure — printing has a Chicago FedEx fallback, packing does not. Cut & prep is your weekend job at Mom's; Monday's section is your day-of run list.
